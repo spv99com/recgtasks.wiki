@@ -2,7 +2,10 @@
 1. open your Google Drive, navigate to any folder you like and create new Google Apps Script
 1. copy source from Github to newly created code.gs on your Google Drive
 1. save your Google Drive script
-1. create time-based trigger(s) which will run function "processRecurrentLists" - running it 1-2x per day should be enough
+1. create time-based trigger(s) which will run function _processRecurrentLists_ - running it 1-2x per day should be enough
+1. enable Tasks API in menu Resources/Advanced Google Services 
+1. enable Tasks API in [Developers Console](https://console.developers.google.com)
+1. try running function _processRecurrentLists_ manually (it will request authorization for the script, but if everything was set properly, no error should appear)
 
 ## Script Configuration
 There is only several configurable parameters. Unfortunately, there is no UI yet, so everything has to be done manually.
