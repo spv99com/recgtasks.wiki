@@ -11,4 +11,5 @@ Recurrent task lists are standard Google Task lists which
 
 ## Disclaimer
 I do not guarantee full and error-free functionality. Use it on your own risk. 
+
 FYI: It works for me since January 2015 without any issues (and I've got maybe 50 repeating tasks in 5 task lists), so I'm hoping it will help you too. :-)
