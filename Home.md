@@ -1,5 +1,5 @@
 ## Overview
-Project RecGTasks was created as a workaround in order to achieve missing functionality of recurrent tasks in Google tasks. As I mentioned - it is just a workaround, but WORKING :-)
+Project RecGTasks was created as a workaround in order to achieve missing functionality of repeating/recurrent tasks in [Google Tasks](https://mail.google.com/tasks/canvas). As I mentioned - it is just a workaround, but WORKING :-)
 
 ## How does it work
 
