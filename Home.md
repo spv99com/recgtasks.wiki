@@ -10,6 +10,6 @@ Recurrent task lists are standard Google Task lists which
 1. tasks in these lists have encoded recurrence pattern in their notes.
 
 ## Disclaimer
-I do not guarantee full and error-free functionality. Use it on your own risk. 
+I do not guarantee completely error-free functionality - it might have some minor issues, which I haven noticed since its first release. Use it on your own risk. 
 
-FYI: It works for me since January 2015 without any issues (and I've got maybe 50 repeating tasks in 5 task lists), so I'm hoping it will help you too. :-)
+FYI: It works for me since January 2015 without any issues (and I've got maybe 50 repeating tasks in 5 task lists), so I hope it will do goo job for you too. :-)
