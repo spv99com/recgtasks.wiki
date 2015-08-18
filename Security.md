@@ -4,7 +4,7 @@ Script **uses** Google Apps user-level properties to store your configuration, s
 
 This script requires granting
 
-* access to your tasks (well, this is what you want it to do, right?)
-* access to your user properties (so it can store your preferences)
-* execution without you being present (so it can run automatically every hour)
+* access to your tasks (_well, this is what you want it to do, right?_)
+* access to your user properties (_so it can store your preferences_)
+* execution without you being present (_so it can run automatically every hour_)
 
