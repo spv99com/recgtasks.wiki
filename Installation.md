@@ -1,5 +1,5 @@
-## Script Installation
-1. navigate to [this page](https://script.google.com/macros/s/AKfycbx8Vc_P-Nqx6DrNwGUOGdlZk91vDzu0T1PvF2Nd4R3w1xA5-hs/exec) 
+## Installation
+1. navigate to [this page](https://script.google.com/macros/s/AKfycbx8Vc_P-Nqx6DrNwGUOGdlZk91vDzu0T1PvF2Nd4R3w1xA5-hs/exec) - it will install this Google Apps web-app for you
 1. Google Apps is going to ask you for permissions so this web-app can manage your tasks. See [Security](https://github.com/sovcik/recgtasks/wiki/Security) for more details.
 1. app will open a page where you can perform basic configuration
   * configure Recurrent Tasks Template List (RTTLs) name prefixes (few characters to distinguish task lists, yes, you can have many of them, containing templates from other task lists)
