@@ -4,6 +4,30 @@ _Recurrent task templates_ are normal tasks saved to recurrent task lists. _Recu
 ## Recurrence Types
 Following recurrence types are supported:
 
-1. DAY - every N days
-1. DoM - on specified Day of Month
-1. DoY - on specified Day of Year
+1. D - every N days
+1. M - on specified Day of Month
+1. Y - on specified Day of Year
+
+## Examples
+### Daily
+Repeat every 2nd **day**
+
+    *E 2 D
+
+Repeat every 4th **day** starting January 2nd, 2018
+
+    *E 4 D S 2018-01-02
+
+### Monthly
+Repeat every **month** on 18th day
+
+    *E 1 M 18
+
+Repeat every 3rd **month** on 11th day, end repeating task in December 2017
+
+    *E 3 M 11 E 2017-12-01
+
+### Yearly
+Repeat every **year** on May 23rd
+
+    *E 1 Y 05/23
