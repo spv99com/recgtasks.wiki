@@ -12,8 +12,9 @@ Configuration allows you tweaking some app properties
 
 In case something seems to be not working as you suppose it to work, you can look into the execution log file (or send it over to developers).
 Following log levels are recognized:
-  1 - important messages
-  2 - warnings
-  3 - information
-  4 - extended information
- 10 - development/debugging information
+
++  1 - important messages
++  2 - warnings
++  3 - information
++  4 - extended information
++ 10 - development/debugging information
