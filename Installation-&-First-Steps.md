@@ -9,12 +9,3 @@
 1. to make this task repeating every 3rd day starting August 1, 2015 add following line to task notes
 
     *E 3 D S 2015-08-01
-
-### What can you configure
-1. configuring recurrent task list name prefix
-
- Script scans all task lists having names prefixed with chosen prefix for recurrent tasks. You can keep the **default prefix, which is "RTTL"**, and name your recurrent task lists accordingly, e.g. "RTTL Home Tasks", "RTTL Company Tasks".
-
-1. configuring task list into which occurrences of tasks will be saved - Destination Task List
-
- This should be your normal task list. Or if you like, you can keep it separated and create a new task list and flip between your standard and recurrent one. App offers you your first task list it will find. Leave it as it is, unless you are already using multiple tasks list.
