@@ -5,6 +5,7 @@ _Recurrent task templates_ are normal tasks saved to recurrent task lists. _Recu
 Following recurrence types are supported:
 
 1. D - every N days
+1. W - every N weeks on specified days
 1. M - on specified Day of Month
 1. Y - on specified Day of Year
 
@@ -17,6 +18,17 @@ Repeat every 2nd **day**
 Repeat every 4th **day** starting January 2nd, 2018
 
     *E 4 D S 2018-01-02
+
+### Weekly
+Repeat every week on Wednesday
+
+    *E 1 W 4
+
+Repeat every 2nd week on Monday & Thursday starting September 1st 2015, ending December 31st, 2015.
+    
+    *E 2 W 25 S 2015-09-01 E 2015-12-31    
+
+The string of numbers coming after letter 'W' specifies days of week. Sunday = 1, Monday = 2, ... Saturday = 7. So 345 = Tuesday, Wednesday & Thursday.
 
 ### Monthly
 Repeat every **month** on 18th day
