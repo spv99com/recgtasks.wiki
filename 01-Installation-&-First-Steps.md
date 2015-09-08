@@ -11,6 +11,7 @@
 
 ## Creating the first recurrent task
 1. open [Google Tasks](https://mail.google.com/tasks/canvas) and create new task list. Set its name to start with RTTL, e.g. "RTTL My repeating tasks". 
+
 ![New list](https://sites.google.com/site/recgtasks/help/task-list-new.png)
 ![New list name](https://sites.google.com/site/recgtasks/help/task-list-new-name.png?attredirects=0)
 
