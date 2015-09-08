@@ -19,7 +19,7 @@
 
 ![New task](https://sites.google.com/site/recgtasks/help/task-new.png?attredirects=0)
 
-1. to make this task repeating every week on Monday and Thursday add following line to the task notes
+1. to make this task repeating every week on Monday and Thursday add following line to the task notes (including the leading asterisk)
 
     *E 1 W 25
 
