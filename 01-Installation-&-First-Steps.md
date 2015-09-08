@@ -19,7 +19,7 @@
 
 ![New task](https://sites.google.com/site/recgtasks/help/task-new.png?attredirects=0)
 
-1. to make this task repeating every week on Monday and Friday September 1st, 2015 add following line to task notes
+1. to make this task repeating every week on Monday and Friday starting September 1st, 2015 add following line to task notes
 
     *E 1 W 25 S 2015-09-01
 
