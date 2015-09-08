@@ -1,7 +1,7 @@
 ## Installation for Chrome users
 1. open Chrome Web Store
 1. search for "Recurrent Tasks for GTasks"
-(should be available under this [link](https://chrome.google.com/webstore/detail/recurrent-tasks-for-gtask/fgmgamfcgnjeficlndkjgelpjplpgdnd)
+(should be available under this [link](https://chrome.google.com/webstore/detail/recurrent-tasks-for-gtask/fgmgamfcgnjeficlndkjgelpjplpgdnd) too)
 1. click Install
 
 ## Installation for non-Chrome browser users
