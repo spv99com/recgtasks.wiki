@@ -11,9 +11,24 @@
 
 ## Creating the first recurrent task
 1. open [Google Tasks](https://mail.google.com/tasks/canvas) and create new task list. Set its name to start with RTTL, e.g. "RTTL My repeating tasks". 
-1. create new task in newly created RTTL task list
-1. to make this task repeating every 3rd day starting August 1, 2015 add following line to task notes
+![New list](https://sites.google.com/site/recgtasks/help/task-list-new.png)
+![New list name](https://sites.google.com/site/recgtasks/help/task-list-new-name.png?attredirects=0)
 
-    *E 3 D S 2015-08-01
+1. create new task in newly created RTTL task list
+
+![New task](https://sites.google.com/site/recgtasks/help/task-new.png?attredirects=0)
+
+1. to make this task repeating every week on Monday and Friday September 1st, 2015 add following line to task notes
+
+    *E 1 W 25 S 2015-09-01
+
+![Task Details](https://sites.google.com/site/recgtasks/help/task-new-detail.png?attredirects=0)
 
 See [Recurrent Tasks](https://github.com/sovcik/recgtasks/wiki/Recurrent-Tasks-Templates) for more details on possible recurrence patterns.
+Explanation of this one is:
+*E - every
+1 - first 
+W - week
+25 - Sunday = 1, Monday = 2, ..., Friday = 5, Saturday = 6, so 25 = Monday & Friday
+S - starting
+2015-09-01 - September 1, 2015
