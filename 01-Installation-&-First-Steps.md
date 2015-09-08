@@ -26,9 +26,10 @@
 
 See [Recurrent Tasks](https://github.com/sovcik/recgtasks/wiki/Recurrent-Tasks-Templates) for more details on possible recurrence patterns.
 Explanation of this one is:
-*E - every
-1 - first 
-W - week
-25 - Sunday = 1, Monday = 2, ..., Friday = 5, Saturday = 6, so 25 = Monday & Friday
-S - starting
-2015-09-01 - September 1, 2015
+
+* *E - every
+* 1 - first 
+* W - week
+* 25 - Sunday = 1, Monday = 2, ..., Friday = 5, Saturday = 6, so 25 = Monday & Friday
+* S - starting
+* 2015-09-01 - September 1, 2015
