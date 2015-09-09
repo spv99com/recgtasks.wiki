@@ -25,7 +25,7 @@
 
 ![Task Details](https://sites.google.com/site/recgtasks/help/task-new-detail.png?attredirects=0)
 
-See [Recurrent Tasks](https://github.com/sovcik/recgtasks/wiki/03 Recurrent-Tasks-Templates) for more details on possible recurrence patterns.
+See [Recurrent Tasks Templates](https://github.com/sovcik/recgtasks/wiki/10 Recurrent-Tasks-Templates) for more details on possible recurrence patterns.
 Explanation of this one is:
 
 * *E - every
