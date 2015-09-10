@@ -2,7 +2,7 @@ Configuration allows you tweaking some app properties
 
 1. configuring recurrent task list name prefix
 
- Script scans all task lists having names prefixed with chosen prefix for recurrent tasks. You can keep the **default prefix, which is "RTTL"**, and name your recurrent task lists accordingly, e.g. "RTTL Home Tasks", "RTTL Company Tasks".
+ Script scans all task lists having names prefixed with chosen prefix for recurrent tasks. You can keep the **default prefix, which is "~R"**, and name your recurrent task lists accordingly, e.g. "~R Home Tasks", "~R Company Tasks".
 
 1. configuring task list into which occurrences of tasks will be saved - Destination Task List
 
