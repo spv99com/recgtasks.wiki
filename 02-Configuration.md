@@ -20,9 +20,11 @@ Following log levels are recognized:
 + 10 - development/debugging information
 
 1. Processing Date Range
+
 How many days into the future will be tasks generated. Default is 3 weeks, but can be changed to up to 8 weeks.
 
 1. Date Format
+
 App does support 3 different date formats:
 
 * Old (kept for backward compatibility purpose) 
