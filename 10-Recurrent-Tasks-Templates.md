@@ -1,7 +1,7 @@
 ## Overview
 _Recurrent task templates_ are normal tasks saved to recurrent task lists. _Recurrent task lists_ are NORMAL Google Tasks lists, which have name prefixed with configured prefix (see [Configuration](https://github.com/sovcik/recgtasks/wiki/02 Configuration)). The only difference between normal task and recurrent task template is recurrence pattern encoded in recurrent task template notes and they do not have any deadline.
 
-> Format of date fields mentioned in examples below depends on your Settings. Examples use "US" date formatting and Sunday as the first day of week.
+> Format of date fields mentioned in examples below depends on your [Settings](https://github.com/jsdev2015/recgtasks/wiki/02-Configuration). Examples use "US" date formatting and Sunday as the first day of week.
 
 ## Recurrence Types
 Following recurrence types are supported:
@@ -30,7 +30,7 @@ Repeat every 2nd week on Monday & Thursday starting September 1st 2015, ending D
     
     *E 2 W 25 S 1/9/2015 E 12/31/2015
 
-The string of numbers coming after letter 'W' specifies days of week. Sunday = 1, Monday = 2, ... Saturday = 7. So 345 = Tuesday, Wednesday & Thursday. (_This depends on Settings too._)
+The string of numbers coming after letter 'W' specifies days of week. Sunday = 1, Monday = 2, ... Saturday = 7. So 345 = Tuesday, Wednesday & Thursday. (_This depends on [Settings](https://github.com/jsdev2015/recgtasks/wiki/02-Configuration) too._)
 
 ### Monthly
 Repeat every **month** on 18th day
