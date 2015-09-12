@@ -9,6 +9,9 @@ Recurrent task lists are standard Google Task lists which
 1. have special naming convention (their name should start with prefix RTTL);
 1. tasks in these lists have encoded recurrence pattern in their notes.
 
+## Support
+Any issues or ideas can be reported through [Google Group](http://groups.google.com/group/recgtasks.) or via sending email to recgtasks@googlegroups.com.
+
 ## Disclaimer
 I do not guarantee completely error-free functionality - it might have some minor issues, which I haven't noticed since its first release. Use it on your own risk. 
 
