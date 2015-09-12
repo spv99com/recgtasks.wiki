@@ -18,3 +18,23 @@ Following log levels are recognized:
 +  3 - information
 +  4 - extended information
 + 10 - development/debugging information
+
+1. Processing Date Range
+How many days into the future will be tasks generated. Default is 3 weeks, but can be changed to up to 8 weeks.
+
+1. Date Format
+App does support 3 different date formats:
+* Old (kept for backward compatibility purpose) 
+  Day of year specification for Yearly recurrence: MM/DD
+  Start and end dates: YYYY-DD-MM
+* US 
+  Day of year specification for Yearly recurrence: MM/DD, e.g 9/15 for Sep 15, 2015
+  Start and end dates: MM/DD/YYYY, e.g. 9/25/2015 for Sep 25, 2015
+* UK
+  Day of year specification for Yearly recurrence: DD/MM, e.g 15/9 for Sep 15, 2015
+  Start and end dates: DD/MM/YYYY, e.g. 25/9/2015 for Sep 25, 2015
+
+1. Week Starts On
+This setting influences how days-of-week specified in weekly recurrence type will be understood.
+"Sunday": 1 = Sunday, ..., 7 = Saturday
+"Monday": 1 = Monday, ..., 7 = Sunday
