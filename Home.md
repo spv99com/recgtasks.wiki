@@ -3,7 +3,7 @@ Project RecGTasks was created as a workaround in order to achieve missing functi
 
 ## How does it work
 
-Solution consists of Google Apps script running every day at 1am (according to user's time-zone). Script creates occurrences of tasks in a specified destination task list. Occurrences will be created based on _[task templates](https://github.com/sovcik/recgtasks/wiki/10 Recurrent-Tasks-Templates)_, which can be maintained in one or more _Recurrent Task Template Lists_ (RTTLs). 
+Solution consists of Google Apps script running every day at 1am (according to user's time-zone). Script creates occurrences of tasks in a specified destination task list. Occurrences will be created based on [Task Templates](https://github.com/jsdev2015/recgtasks/wiki/10-Recurrent-Tasks-Templates), which can be maintained in one or more _Recurrent Task Template Lists_ (RTTLs). 
 Recurrent task lists are standard Google Task lists which
 
 1. have special naming convention (their name should start with a prefix defined in Settings );
