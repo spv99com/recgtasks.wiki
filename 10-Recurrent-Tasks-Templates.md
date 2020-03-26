@@ -1,5 +1,5 @@
 ## Overview
-_Recurrent task templates_ are normal tasks saved to recurrent task lists. _Recurrent task lists_ are NORMAL Google Tasks lists, which have name prefixed with configured prefix (see [Configuration](https://github.com/sovcik/recgtasks/wiki/02 Configuration)). The only difference between normal task and recurrent task template is recurrence pattern encoded in recurrent task template notes and they do not have any deadline.
+_Recurrent task templates_ are standard tasks, which have recurrence pattern embedded in notes and they do not have any deadline.
 
 > Format of date fields mentioned in examples below depends on your [Settings](https://github.com/jsdev2015/recgtasks/wiki/02-Configuration). Examples use "US" date formatting and Sunday as the first day of week.
 
