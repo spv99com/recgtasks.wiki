@@ -2,7 +2,7 @@ Configuration allows you tweaking some app properties
 
 ### Task list name prefix ###
 
- Script scans all task lists having names prefixed with chosen prefix for recurrent tasks. You can keep the **default prefix, which is "~R"**, and name your recurrent task lists accordingly, e.g. "~R Home Tasks", "~R Company Tasks".
+> Task list prefix has been removed in version 2.0.0. Since then it is possible to have task templates in any task list.
 
 ### Destination Task List ###
 
